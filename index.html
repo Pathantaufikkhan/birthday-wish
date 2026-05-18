@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Spiritual Birthday Blessing</title>
+    
+    <!-- Google Fonts for Dreamy Vibe -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Audio Element for Krishna Flute -->
+    <audio id="bg-music" loop>
+        <source src="assets/krishna_flute.m4a" type="audio/mp4">
+    </audio>
+
+    <!-- Floating Music Control -->
+    <button id="music-btn" class="glass-btn float-btn">
+        <span id="music-icon">🪈</span>
+    </button>
+
+    <!-- Falling Petals/Stars Container -->
+    <div id="particles-container"></div>
+
+    <!-- Hero Section -->
+    <header id="hero" class="section">
+        <div class="hero-content fade-in">
+            <h1 class="ethereal-text">Happy<br>Birthday</h1>
+            <p class="subtitle">To a truly beautiful soul.</p>
+            <div class="peacock-icon">🦚</div>
+            <button id="start-btn" class="soft-btn">Begin the Journey ✨</button>
+        </div>
+    </header>
+
+    <!-- Typing Letter Section -->
+    <section id="letter-section" class="section">
+        <div class="glass-card slide-up">
+            <h2 class="section-title">A Letter For You</h2>
+            <div id="typing-text" class="typing-container"></div>
+        </div>
+    </section>
+
+    <!-- Funny Lazy but Hardworking Section -->
+    <section id="funny-section" class="section">
+        <div class="flip-card slide-up" id="lazy-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front glass-card">
+                    <h3 class="gold-text">Tap to reveal a universal truth...</h3>
+                    <div class="icon-large">😴</div>
+                </div>
+                <div class="flip-card-back glass-card">
+                    <h3>Lazy... but Hardworking!</h3>
+                    <p>Somehow you manage to love sleep more than anyone else, yet you still outwork us all. It's a superpower, honestly! 🌟</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kind Soul Appreciation Cards -->
+    <section id="kind-soul-section" class="section">
+        <h2 class="section-title slide-up">A Heart of Gold</h2>
+        <div class="cards-container">
+            <div class="appreciation-card glass-card slide-up">
+                <div class="card-icon">🌸</div>
+                <h3>Purity</h3>
+                <p>Your intentions are always pure and your devotion is inspiring to witness.</p>
+            </div>
+            <div class="appreciation-card glass-card slide-up">
+                <div class="card-icon">🕊️</div>
+                <h3>Kindness</h3>
+                <p>You spread warmth and gentleness wherever you go, lifting up those around you.</p>
+            </div>
+            <div class="appreciation-card glass-card slide-up">
+                <div class="card-icon">✨</div>
+                <h3>Grace</h3>
+                <p>You handle life's challenges with the grace of someone deeply connected to the divine.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Night-Sky Timeline -->
+    <section id="timeline-section" class="section">
+        <h2 class="section-title fade-in">Constellation of Memories</h2>
+        <p class="instruction fade-in">Tap the glowing stars to reveal moments</p>
+        
+        <div class="night-sky-container">
+            <!-- Stars will be positioned absolutely via CSS -->
+            <div class="star-point" style="top: 20%; left: 30%;" data-title="First Meeting" data-desc="The day our paths crossed."></div>
+            <div class="star-point" style="top: 50%; left: 70%;" data-title="Spiritual Talks" data-desc="Deep conversations that fed the soul."></div>
+            <div class="star-point" style="top: 80%; left: 40%;" data-title="The Unexpected Bond" data-desc="We never planned it, yet the bond became special."></div>
+            
+            <svg class="constellation-lines" width="100%" height="100%">
+                <line x1="30%" y1="20%" x2="70%" y2="50%" stroke="rgba(255, 215, 0, 0.3)" stroke-width="1" stroke-dasharray="5,5" />
+                <line x1="70%" y1="50%" x2="40%" y2="80%" stroke="rgba(255, 215, 0, 0.3)" stroke-width="1" stroke-dasharray="5,5" />
+            </svg>
+        </div>
+
+        <!-- Popup for memories -->
+        <div id="memory-popup" class="glass-card hidden">
+            <h3 id="memory-title"></h3>
+            <p id="memory-desc"></p>
+            <button id="close-memory" class="close-btn">×</button>
+        </div>
+    </section>
+
+    <!-- Swipe Gallery -->
+    <section id="gallery-section" class="section">
+        <h2 class="section-title slide-up">Beautiful Moments</h2>
+        <div class="swipe-gallery">
+            <div class="gallery-track">
+                <div class="gallery-item glass-card"><img src="assets/memory1.jpg" alt="Memory 1" class="gallery-img"></div>
+                <div class="gallery-item glass-card"><img src="assets/memory2.jpg" alt="Memory 2" class="gallery-img"></div>
+                <div class="gallery-item glass-card"><img src="assets/memory3.jpg" alt="Memory 3" class="gallery-img"></div>
+                <div class="gallery-item glass-card"><img src="assets/memory4.jpg" alt="Memory 4" class="gallery-img"></div>
+            </div>
+        </div>
+        <p class="swipe-hint">Swipe left & right ↔️</p>
+    </section>
+
+    <!-- Ending Blessing Reveal -->
+    <section id="blessing-section" class="section">
+        <div class="surprise-container fade-in">
+            <div class="flute-icon">🎶</div>
+            <h2 class="section-title">A Final Blessing</h2>
+            <button id="reveal-btn" class="soft-btn pulse-gold">Receive Blessing 🪷</button>
+            <div id="hidden-blessing" class="hidden glass-card">
+                <img src="assets/krishna_blessing.png" alt="Krishna Blessing" class="blessing-img">
+                <h3>Hare Krishna 🙏</h3>
+                <p>May Lord Krishna always protect you, guide your steps, and fill your life with eternal peace, boundless joy, and divine love. Wishing you the happiest and most blessed birthday ever. ❤️</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Canvas Confetti API -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
